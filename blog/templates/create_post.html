@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Create post</title>
+</head>
+<body>
+	<h1>Create a new post</h1>
+	<form method = "POST">
+		{% csrf_token %}
+		<label for = "title">Title:</label><br>
+		<input type = "text" id = "title" name = "title" placeholder = "Enter post title" required><br><br>
+
+		<label for = "content">Content:</label><br>
+		<textarea id = "content" name = "content" placeholder = "Write your post..." rows="6" cols = "50" required></textarea><br><br>
+
+		<button type = "submit">Create Post</button>
+	</form>
+</body>
+</html>
